@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.fronobear.ghost_vision.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MixinLivingEntityRenderer"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
